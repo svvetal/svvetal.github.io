@@ -273,15 +273,15 @@
         <div class="project-grid" id="project-grid">
           <article class="project-card" data-date="">
             <div class="project-art art-localization"><img src="assets/Unitree%20G1%20Climbing%20Industrial%20Stairs.png" alt="Unitree G1 humanoid climbing industrial stairs while holding the handrails and carrying a tool" loading="lazy" /></div>
-            <div class="project-info"><div class="project-identifier"><span>ONGOING CAPSTONE · CMU MRSD</span><span class="project-sponsor"><span>2026–2027</span><img class="fieldai-logo" src="assets/fieldai-logo.svg" alt="FieldAI logo" loading="lazy" /></span></div><h3>Humanoid Whole-Body Locomotion &amp; Manipulation</h3><p>Developing learning-based whole-body locomotion and control for a Unitree G1 humanoid to navigate industrial stairs, use handrail contact for stability, and manipulate tools. Exploring reinforcement learning, tactile sensing, and sim-to-real transfer.</p><div class="project-foot"><div class="tag-list"><span>Unitree G1</span><span>ROS 2</span><span>MuJoCo</span><span>Isaac-Sim</span><span>Reinforcement Learning</span><span>Whole-Body Control</span><span>Tactile Sensing</span><span>Sim-to-Real</span></div><button class="project-open" type="button" data-dialog="project-fieldai">Project details <span aria-hidden="true">↗</span></button></div></div>
+            <div class="project-info"><div class="project-identifier"><span>ONGOING CAPSTONE · CMU MRSD</span><span class="project-sponsor"><span>2026–PRESENT</span><img class="fieldai-logo" src="assets/fieldai-logo.svg" alt="FieldAI logo" loading="lazy" /></span></div><h3>Humanoid Whole-Body Locomotion &amp; Manipulation</h3><p>Training PPO locomotion and manipulation policies for a Unitree G1 in Isaac Lab, using parallel environments for ship-ladder climbing, handrail balance, and tool use. Targeting zero-shot sim-to-real transfer.</p><div class="project-foot"><div class="tag-list"><span>Unitree G1</span><span>Isaac Lab</span><span>PPO</span><span>Asymmetric Actor-Critic</span><span>Teacher–Student Learning</span><span>Tactile Feedback</span><span>Domain Randomization</span></div><button class="project-open" type="button" data-dialog="project-fieldai">Project details <span aria-hidden="true">↗</span></button></div></div>
           </article>
           <article class="project-card" data-date="">
             <div class="project-art art-racing"><img src="assets/f1tenth_NX.webp" alt="F1TENTH autonomous racing car equipped with a LiDAR sensor and onboard computing hardware" loading="lazy" /></div>
             <div class="project-info"><div class="project-identifier"><span>CMU · ROBOT MOBILITY</span><span>AUG 2026 - OCT 2026</span></div><h3>F1TENTH<br />Autonomous Driving</h3><p>Built ROS 2/C++ racing controllers for LiDAR emergency braking, PID wall following, Follow-the-Gap, Pure Pursuit, and RRT/RRT*. Curvature-aware speed planning cut a recorded lap from 12.00 s to 9.59 s (20.1%) with a 0.458 m maximum tracking error.</p><div class="project-foot"><div class="tag-list"><span>ROS 2</span><span>C++</span><span>Autonomous Driving</span><span>PID</span><span>Pure Pursuit</span><span>RRT/RRT*</span></div><button class="project-open" type="button" data-dialog="project-f1tenth">Project details <span aria-hidden="true">↗</span></button></div></div>
           </article>
           <article class="project-card" data-date="">
-            <div class="project-art art-manip"><img src="assets/panda.png" alt="Franka Panda 7-DOF robotic manipulator used for collision-aware motion planning in MuJoCo" loading="lazy" /></div>
-            <div class="project-info"><div class="project-identifier"><span>CMU · ROBOT AUTONOMY</span><span>AUG 2026 - NOV 2026</span></div><h3>Franka Robot Autonomy</h3><p>Built joint-space motion-planning pipelines for a Franka Panda in MuJoCo, combining kinematic modeling and SAT collision detection with RRT exploration, shortcutting, and PRM roadmap construction.</p><div class="project-foot"><div class="tag-list"><span>Python</span><span>NumPy</span><span>MuJoCo</span><span>Robotics Kinematics</span><span>Jacobian IK</span><span>SAT Collision Detection</span><span>RRT</span><span>PRM</span><span>Motion Planning</span></div><button class="project-open" type="button" data-dialog="project-franka">Project details <span aria-hidden="true">↗</span></button></div></div>
+            <div class="project-art art-manip"><img src="assets/panda.png" alt="Franka Panda robotic arm performing force-guided peg insertion" loading="lazy" /></div>
+            <div class="project-info"><div class="project-identifier"><span>CMU · ROBOT AUTONOMY</span><span>AUG 2026–PRESENT</span></div><h3>Sim-to-Real Force-Guided Peg Insertion (FORGE)</h3><p>Deployed a PPO + LSTM insertion policy on a Franka Panda, reaching 97% success below 1 mm error over 480 real trials. Modeled joint friction to cut tracking error 39% and improve robustness under sim-to-real mismatch.</p><div class="project-foot"><div class="tag-list"><span>Franka Panda</span><span>PPO + LSTM</span><span>Isaac Lab</span><span>Force-Guided Control</span><span>Sim-to-Real</span><span>Friction Modeling</span></div><button class="project-open" type="button" data-dialog="project-franka">Project details <span aria-hidden="true">↗</span></button></div></div>
           </article>
           <article class="project-card project-card-parking" data-date="2021">
             <div class="project-art art-parking"><img src="assets/smart-parking-system.jpg" alt="Prototype of the IoT parking system with IR sensors, model cars, Arduino hardware, and four marked parking bays" loading="lazy" /></div>
@@ -301,36 +301,34 @@
           </article>
         </div>
         <dialog class="project-dialog" id="project-fieldai" aria-labelledby="project-fieldai-title">
-          <div class="project-dialog-head"><span>ONGOING CAPSTONE · CMU MRSD · 2026–2027</span><img class="fieldai-logo" src="assets/fieldai-logo.svg" alt="FieldAI logo" /><button class="dialog-close" type="button" aria-label="Close project details">×</button></div>
+          <div class="project-dialog-head"><span>ONGOING CAPSTONE · CMU MRSD · 2026–PRESENT</span><img class="fieldai-logo" src="assets/fieldai-logo.svg" alt="FieldAI logo" /><button class="dialog-close" type="button" aria-label="Close project details">×</button></div>
           <h3 id="project-fieldai-title">Humanoid Whole-Body Locomotion &amp; Manipulation</h3>
-          <p class="project-dialog-intro">Developing an autonomous Unitree G1 humanoid for human-centric industrial environments. The research direction brings together whole-body locomotion, contact-aware control, perception, and tool manipulation; implementation and evaluation are ongoing.</p>
+          <p class="project-dialog-intro">Training PPO whole-body locomotion and manipulation policies for a Unitree G1 humanoid in Isaac Lab. Parallel simulation environments target ship-ladder climbing, handrail balance, and tool use, with the goal of zero-shot sim-to-real transfer.</p>
           <dl class="project-detail-grid">
-            <div><dt>Learning-based whole-body locomotion</dt><dd>Investigating reinforcement learning and whole-body control for dynamic balance, steep stair ascent and descent, and coordinated arm–leg motion.</dd></div>
-            <div><dt>Contact-rich perception &amp; control</dt><dd>Exploring tactile sensing, proprioception, and environmental perception for contact-aware foot placement, handrail grasping, and stable locomotion.</dd></div>
-            <div><dt>Simulation &amp; sim-to-real</dt><dd>Building a MuJoCo / Isaac-Sim simulation workflow to develop and evaluate locomotion policies ahead of physical deployment on the Unitree G1.</dd></div>
-            <div><dt>Autonomous mobile manipulation</dt><dd>Working toward an integrated system for environment perception, task planning, locomotion, and precision impact-driver operation on an elevated industrial platform.</dd></div>
-            <div><dt>Project objectives</dt><dd>The sponsor specification targets autonomous ascent and descent of 48-inch, five-tread ship stairs, handrail-assisted stability, tool operation, and mission completion within four minutes.</dd></div>
-            <div><dt>Current status</dt><dd>Ongoing course capstone project (2026–2027)</dd></div>
+            <div><dt>Policy training</dt><dd>Training PPO whole-body locomotion and manipulation policies in Isaac Lab with parallel environments for ship-ladder climbing, handrail balance, and tool use.</dd></div>
+            <div><dt>Asymmetric actor-critic</dt><dd>Designing an asymmetric actor-critic that uses privileged terrain and contact observations during training, then distills the teacher policy into a deployable student.</dd></div>
+            <div><dt>Deployable policy inputs</dt><dd>The student policy is driven by proprioceptive history and tactile feedback.</dd></div>
+            <div><dt>Contact-aware learning</dt><dd>Shaping rewards for foot placement and handrail grasping, with stair-height curriculum learning to develop stable contact behaviors.</dd></div>
+            <div><dt>Sim-to-real strategy</dt><dd>Applying domain randomization to target zero-shot transfer from simulation to the Unitree G1.</dd></div>
+            <div><dt>Current status</dt><dd>Ongoing MRSD capstone project sponsored by FieldAI (2026–present).</dd></div>
           </dl>
         </dialog>
         <dialog class="project-dialog" id="project-franka" aria-labelledby="project-franka-title">
-          <div class="project-dialog-head"><span>CMU · ROBOT AUTONOMY · MUJOCO SIMULATION</span><button class="dialog-close" type="button" aria-label="Close project details">×</button></div>
-          <h3 id="project-franka-title">Franka Robot Autonomy — Collision-Aware Motion Planning</h3>
-          <p class="project-dialog-intro">Built joint-space planning pipelines for a 7-DOF Franka Panda manipulator in MuJoCo. The project brings together geometric kinematics, collision checking, sampling-based planning, and simulated trajectory playback.</p>
+          <div class="project-dialog-head"><span>CMU · ROBOT AUTONOMY · SIM-TO-REAL</span><button class="dialog-close" type="button" aria-label="Close project details">×</button></div>
+          <h3 id="project-franka-title">Sim-to-Real Force-Guided Peg Insertion (FORGE)</h3>
+          <p class="project-dialog-intro">Deployed a force-guided reinforcement-learning insertion policy on a Franka Panda. Across 480 real-robot trials, the policy achieved 97% success at less than 1 mm error and 82% at 2.5–5 mm error, within about three percentage points of simulation.</p>
           <dl class="project-detail-grid">
-            <div><dt>Robot model &amp; collision geometry</dt><dd>Modeled Franka links and obstacles as oriented bounding boxes. Used the Separating Axis Theorem (SAT) for geometric collision checks in configuration space.</dd></div>
-            <div><dt>RRT motion planning</dt><dd>Implemented a single-tree RRT extension strategy with 10% goal bias, followed by randomized waypoint shortcuts validated against collisions.</dd></div>
-            <div><dt>PRM roadmap planning</dt><dd>Constructed a roadmap from 1,000 sampled configurations and collision-validated its joint-space edges for subsequent path queries.</dd></div>
-            <div><dt>Simulated playback</dt><dd>Integrated joint-space trajectory interpolation with gravity-compensated PD torque control for playback in MuJoCo.</dd></div>
-            <div><dt>Supplementary kinematics</dt><dd>Explored weighted damped-least-squares inverse kinematics using the manipulator Jacobian.</dd></div>
+            <div><dt>Force-guided insertion</dt><dd>Deployed a PPO + LSTM insertion policy trained in Isaac Lab on a Franka Panda. Real-robot success reached 97% below 1 mm error and 82% for 2.5–5 mm error over 480 trials.</dd></div>
+            <div><dt>Sim-to-real performance</dt><dd>Real-world success stayed within approximately three percentage points of simulation.</dd></div>
+            <div><dt>Joint-friction modeling</dt><dd>Modeled joint friction from robot data, addressing the main sim-to-real gap and reducing tracking error by 39% (8.7 mm to 5.3 mm).</dd></div>
+            <div><dt>Friction curriculum</dt><dd>A friction curriculum raised success from 0% to 83–90% under robot friction; FORGE achieved 63–71%.</dd></div>
           </dl>
-          <section class="project-media project-demo-section" aria-labelledby="franka-videos-title">
-            <h4 id="franka-videos-title">Motion-planning demos</h4>
-            <div class="project-demo-links">
-              <a class="project-demo-link" href="https://youtu.be/4ZZy9Jrrs1s" target="_blank" rel="noopener noreferrer">RRT path <span>↗</span></a>
-              <a class="project-demo-link" href="https://youtu.be/Hvsm1y_D1ek" target="_blank" rel="noopener noreferrer">RRT with shortcutting <span>↗</span></a>
-              <a class="project-demo-link" href="https://youtu.be/Cb0ACgUyGzM" target="_blank" rel="noopener noreferrer">PRM path <span>↗</span></a>
-              <a class="project-demo-link" href="https://github.com/svvetal/Franka-Robot-Autonomy" target="_blank" rel="noopener noreferrer">GitHub repository <span>↗</span></a>
+          <section class="project-media experience-gallery" aria-labelledby="franka-videos-title">
+            <h4 id="franka-videos-title">Real-robot peg insertion demos</h4>
+            <div class="experience-gallery-grid franka-demo-grid">
+              <figure><img src="assets/franka-peg-insertion-01.gif" alt="Franka Panda aligning its gripper tool with a peg insertion fixture, demo view 1" loading="lazy" /><figcaption>Force-guided insertion · view 1</figcaption></figure>
+              <figure><img src="assets/franka-peg-insertion-02.gif" alt="Franka Panda moving a peg toward the insertion fixture, demo view 2" loading="lazy" /><figcaption>Force-guided insertion · view 2</figcaption></figure>
+              <figure><img src="assets/franka-peg-insertion-03.gif" alt="Franka Panda performing a peg insertion trial, demo view 3" loading="lazy" /><figcaption>Force-guided insertion · view 3</figcaption></figure>
             </div>
           </section>
         </dialog>
@@ -504,8 +502,21 @@
 
     <section id="certificates" class="section cert-section" aria-labelledby="certificates-heading">
       <div class="container">
-        <div class="section-header"><span class="section-rule"></span><span class="section-hint">VALIDATION & RECOGNITION</span></div>
-        <div class="section-lead-row"><div><p class="eyebrow overline">LEARNED, BUILT, RECOGNIZED</p><h2 class="section-title" id="certificates-heading">Proof of <em>progress.</em></h2></div><p class="section-side-note">A visual archive of competitive wins, technical training, and structured learning milestones that support my robotics journey.</p></div>
+        <details class="section-disclosure">
+          <summary class="section-disclosure-summary">
+            <span class="section-disclosure-copy">
+              <span class="section-header"><span class="section-rule"></span><span class="section-hint">VALIDATION &amp; RECOGNITION</span></span>
+              <span class="section-disclosure-lead">
+                <span class="section-disclosure-title">
+                  <span class="eyebrow overline">LEARNED, BUILT, RECOGNIZED</span>
+                  <span class="section-title" id="certificates-heading" role="heading" aria-level="2">Proof of <em>progress.</em></span>
+                </span>
+                <span class="section-side-note">A visual archive of competitive wins, technical training, and structured learning milestones that support my robotics journey.</span>
+              </span>
+            </span>
+            <span class="section-disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="section-disclosure-content">
 
         <div class="filter-bar cert-filter-bar" role="group" aria-label="Filter certificates by category">
           <button class="filter-btn cert-filter-btn active" type="button" data-filter="all" aria-pressed="true">All certificates <span>11</span></button>
@@ -672,6 +683,8 @@
             </div>
           </article>
         </div>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -681,8 +694,20 @@
 
     <section class="section education-section" aria-labelledby="education-heading">
       <div class="container">
-        <div class="section-header"><span class="section-rule"></span><span class="section-hint">FOUNDATIONS</span></div>
-        <div class="edu-heading"><p class="eyebrow overline">THE ACADEMIC SIDE</p><h2 id="education-heading" class="section-title">Never stop <em>learning.</em></h2></div>
+        <details class="section-disclosure">
+          <summary class="section-disclosure-summary">
+            <span class="section-disclosure-copy">
+              <span class="section-header"><span class="section-rule"></span><span class="section-hint">FOUNDATIONS</span></span>
+              <span class="section-disclosure-lead">
+                <span class="section-disclosure-title">
+                  <span class="eyebrow overline">THE ACADEMIC SIDE</span>
+                  <span id="education-heading" class="section-title" role="heading" aria-level="2">Never stop <em>learning.</em></span>
+                </span>
+              </span>
+            </span>
+            <span class="section-disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="section-disclosure-content">
         <div class="edu-grid">
           <article class="edu-card">
             <div class="edu-top"><span>GRADUATE</span><span>2026 — 2028</span></div>
@@ -709,6 +734,8 @@
             <div class="edu-bottom">Khadki, Pune <span>↗</span></div>
           </article>
         </div>
+          </div>
+        </details>
       </div>
     </section>
 
